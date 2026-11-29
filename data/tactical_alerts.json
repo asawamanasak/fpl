@@ -1,22 +1,14 @@
 {
-  "last_checked": "2026-11-29T01:21:58.684972+00:00",
-  "total_alerts": 6,
+  "last_checked": "2026-11-29T17:13:00.885117+00:00",
+  "total_alerts": 5,
   "alerts": [
-    {
-      "id": 1,
-      "web_name": "Raya",
-      "status": "d",
-      "chance": 75,
-      "news": "Shoulder injury - 75% chance of playing",
-      "timestamp": "2026-11-29T01:21:58.684847+00:00"
-    },
     {
       "id": 165,
       "web_name": "João Pedro",
       "status": "i",
       "chance": 0,
       "news": "Thigh injury - Unknown return date",
-      "timestamp": "2026-11-29T01:21:58.684875+00:00"
+      "timestamp": "2026-11-29T17:13:00.884970+00:00"
     },
     {
       "id": 229,
@@ -24,7 +16,7 @@
       "status": "s",
       "chance": 0,
       "news": "Suspended until 13 Dec",
-      "timestamp": "2026-11-29T01:21:58.684881+00:00"
+      "timestamp": "2026-11-29T17:13:00.884996+00:00"
     },
     {
       "id": 367,
@@ -32,7 +24,7 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Expected back 2 Dec",
-      "timestamp": "2026-11-29T01:21:58.684888+00:00"
+      "timestamp": "2026-11-29T17:13:00.885006+00:00"
     },
     {
       "id": 418,
@@ -40,7 +32,7 @@
       "status": "s",
       "chance": 0,
       "news": "Suspended until 5 Dec",
-      "timestamp": "2026-11-29T01:21:58.684894+00:00"
+      "timestamp": "2026-11-29T17:13:00.885012+00:00"
     },
     {
       "id": 544,
@@ -48,7 +40,7 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Unknown return date",
-      "timestamp": "2026-11-29T01:21:58.684899+00:00"
+      "timestamp": "2026-11-29T17:13:00.885018+00:00"
     }
   ]
 }
