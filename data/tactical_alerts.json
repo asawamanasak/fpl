@@ -1,6 +1,6 @@
 {
-  "last_checked": "2026-12-02T02:52:49.486690+00:00",
-  "total_alerts": 5,
+  "last_checked": "2026-12-03T01:08:21.243351+00:00",
+  "total_alerts": 4,
   "alerts": [
     {
       "id": 165,
@@ -8,7 +8,7 @@
       "status": "i",
       "chance": 0,
       "news": "Thigh injury - Unknown return date",
-      "timestamp": "2026-12-02T02:52:49.486537+00:00"
+      "timestamp": "2026-12-03T01:08:21.243210+00:00"
     },
     {
       "id": 229,
@@ -16,7 +16,7 @@
       "status": "s",
       "chance": 0,
       "news": "Suspended until 13 Dec",
-      "timestamp": "2026-12-02T02:52:49.486559+00:00"
+      "timestamp": "2026-12-03T01:08:21.243236+00:00"
     },
     {
       "id": 367,
@@ -24,15 +24,7 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Expected back 5 Dec",
-      "timestamp": "2026-12-02T02:52:49.486567+00:00"
-    },
-    {
-      "id": 418,
-      "web_name": "Maguire",
-      "status": "s",
-      "chance": 0,
-      "news": "Suspended until 5 Dec",
-      "timestamp": "2026-12-02T02:52:49.486587+00:00"
+      "timestamp": "2026-12-03T01:08:21.243248+00:00"
     },
     {
       "id": 544,
@@ -40,7 +32,7 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Unknown return date",
-      "timestamp": "2026-12-02T02:52:49.486592+00:00"
+      "timestamp": "2026-12-03T01:08:21.243261+00:00"
     }
   ]
 }
