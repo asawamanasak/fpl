@@ -1,6 +1,6 @@
 {
-  "last_checked": "2026-12-04T02:02:07.818024+00:00",
-  "total_alerts": 5,
+  "last_checked": "2026-12-05T20:38:12.432505+00:00",
+  "total_alerts": 6,
   "alerts": [
     {
       "id": 165,
@@ -8,7 +8,7 @@
       "status": "i",
       "chance": 0,
       "news": "Thigh injury - Unknown return date",
-      "timestamp": "2026-12-04T02:02:07.817909+00:00"
+      "timestamp": "2026-12-05T20:38:12.432358+00:00"
     },
     {
       "id": 204,
@@ -16,7 +16,7 @@
       "status": "d",
       "chance": 75,
       "news": "Unspecified injury - 75% chance of playing",
-      "timestamp": "2026-12-04T02:02:07.817931+00:00"
+      "timestamp": "2026-12-05T20:38:12.432385+00:00"
     },
     {
       "id": 229,
@@ -24,7 +24,7 @@
       "status": "s",
       "chance": 0,
       "news": "Suspended until 13 Dec",
-      "timestamp": "2026-12-04T02:02:07.817935+00:00"
+      "timestamp": "2026-12-05T20:38:12.432391+00:00"
     },
     {
       "id": 367,
@@ -32,7 +32,15 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Expected back 5 Dec",
-      "timestamp": "2026-12-04T02:02:07.817943+00:00"
+      "timestamp": "2026-12-05T20:38:12.432400+00:00"
+    },
+    {
+      "id": 418,
+      "web_name": "Maguire",
+      "status": "d",
+      "chance": 75,
+      "news": "Unspecified injury - 75% chance of playing",
+      "timestamp": "2026-12-05T20:38:12.432406+00:00"
     },
     {
       "id": 544,
@@ -40,7 +48,7 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Unknown return date",
-      "timestamp": "2026-12-04T02:02:07.817954+00:00"
+      "timestamp": "2026-12-05T20:38:12.432413+00:00"
     }
   ]
 }
