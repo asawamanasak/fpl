@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-06T01:53:04.630459+00:00",
+  "last_checked": "2026-12-06T18:08:55.177295+00:00",
   "total_alerts": 7,
   "alerts": [
     {
@@ -8,7 +8,7 @@
       "status": "i",
       "chance": 0,
       "news": "Thigh injury - Unknown return date",
-      "timestamp": "2026-12-06T01:53:04.630316+00:00"
+      "timestamp": "2026-12-06T18:08:55.177107+00:00"
     },
     {
       "id": 204,
@@ -16,23 +16,15 @@
       "status": "d",
       "chance": 75,
       "news": "Unspecified injury - 75% chance of playing",
-      "timestamp": "2026-12-06T01:53:04.630343+00:00"
-    },
-    {
-      "id": 229,
-      "web_name": "Tarkowski",
-      "status": "s",
-      "chance": 0,
-      "news": "Suspended until 13 Dec",
-      "timestamp": "2026-12-06T01:53:04.630347+00:00"
+      "timestamp": "2026-12-06T18:08:55.177129+00:00"
     },
     {
       "id": 367,
       "web_name": "Gakpo",
       "status": "i",
       "chance": 0,
-      "news": "Calf injury - Expected back 5 Dec",
-      "timestamp": "2026-12-06T01:53:04.630356+00:00"
+      "news": "Calf injury - Expected back 12 Dec",
+      "timestamp": "2026-12-06T18:08:55.177142+00:00"
     },
     {
       "id": 418,
@@ -40,7 +32,7 @@
       "status": "d",
       "chance": 50,
       "news": "Unspecified injury - 50% chance of playing",
-      "timestamp": "2026-12-06T01:53:04.630362+00:00"
+      "timestamp": "2026-12-06T18:08:55.177151+00:00"
     },
     {
       "id": 423,
@@ -48,7 +40,7 @@
       "status": "d",
       "chance": 50,
       "news": "Unspecified injury - 50% chance of playing",
-      "timestamp": "2026-12-06T01:53:04.630365+00:00"
+      "timestamp": "2026-12-06T18:08:55.177154+00:00"
     },
     {
       "id": 544,
@@ -56,7 +48,15 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Unknown return date",
-      "timestamp": "2026-12-06T01:53:04.630370+00:00"
+      "timestamp": "2026-12-06T18:08:55.177161+00:00"
+    },
+    {
+      "id": 593,
+      "web_name": "Dedić",
+      "status": "s",
+      "chance": 0,
+      "news": "Suspended until 19 Dec",
+      "timestamp": "2026-12-06T18:08:55.177165+00:00"
     }
   ]
 }
