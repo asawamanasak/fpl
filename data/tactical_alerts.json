@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-06T18:08:55.177295+00:00",
+  "last_checked": "2026-12-07T22:05:00.984420+00:00",
   "total_alerts": 7,
   "alerts": [
     {
@@ -8,7 +8,7 @@
       "status": "i",
       "chance": 0,
       "news": "Thigh injury - Unknown return date",
-      "timestamp": "2026-12-06T18:08:55.177107+00:00"
+      "timestamp": "2026-12-07T22:05:00.984239+00:00"
     },
     {
       "id": 204,
@@ -16,7 +16,7 @@
       "status": "d",
       "chance": 75,
       "news": "Unspecified injury - 75% chance of playing",
-      "timestamp": "2026-12-06T18:08:55.177129+00:00"
+      "timestamp": "2026-12-07T22:05:00.984256+00:00"
     },
     {
       "id": 367,
@@ -24,7 +24,7 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Expected back 12 Dec",
-      "timestamp": "2026-12-06T18:08:55.177142+00:00"
+      "timestamp": "2026-12-07T22:05:00.984270+00:00"
     },
     {
       "id": 418,
@@ -32,15 +32,15 @@
       "status": "d",
       "chance": 50,
       "news": "Unspecified injury - 50% chance of playing",
-      "timestamp": "2026-12-06T18:08:55.177151+00:00"
+      "timestamp": "2026-12-07T22:05:00.984278+00:00"
     },
     {
       "id": 423,
       "web_name": "Shaw",
       "status": "d",
-      "chance": 50,
-      "news": "Unspecified injury - 50% chance of playing",
-      "timestamp": "2026-12-06T18:08:55.177154+00:00"
+      "chance": 75,
+      "news": "Unspecified injury - 75% chance of playing",
+      "timestamp": "2026-12-07T22:05:00.984281+00:00"
     },
     {
       "id": 544,
@@ -48,7 +48,7 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Unknown return date",
-      "timestamp": "2026-12-06T18:08:55.177161+00:00"
+      "timestamp": "2026-12-07T22:05:00.984289+00:00"
     },
     {
       "id": 593,
@@ -56,7 +56,7 @@
       "status": "s",
       "chance": 0,
       "news": "Suspended until 19 Dec",
-      "timestamp": "2026-12-06T18:08:55.177165+00:00"
+      "timestamp": "2026-12-07T22:05:00.984293+00:00"
     }
   ]
 }
