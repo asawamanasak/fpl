@@ -1,6 +1,6 @@
 {
-  "last_checked": "2026-12-07T22:05:00.984420+00:00",
-  "total_alerts": 7,
+  "last_checked": "2026-12-08T19:43:11.547413+00:00",
+  "total_alerts": 5,
   "alerts": [
     {
       "id": 165,
@@ -8,7 +8,7 @@
       "status": "i",
       "chance": 0,
       "news": "Thigh injury - Unknown return date",
-      "timestamp": "2026-12-07T22:05:00.984239+00:00"
+      "timestamp": "2026-12-08T19:43:11.547299+00:00"
     },
     {
       "id": 204,
@@ -16,31 +16,15 @@
       "status": "d",
       "chance": 75,
       "news": "Unspecified injury - 75% chance of playing",
-      "timestamp": "2026-12-07T22:05:00.984256+00:00"
+      "timestamp": "2026-12-08T19:43:11.547319+00:00"
     },
     {
       "id": 367,
       "web_name": "Gakpo",
-      "status": "i",
-      "chance": 0,
-      "news": "Calf injury - Expected back 12 Dec",
-      "timestamp": "2026-12-07T22:05:00.984270+00:00"
-    },
-    {
-      "id": 418,
-      "web_name": "Maguire",
       "status": "d",
       "chance": 50,
-      "news": "Unspecified injury - 50% chance of playing",
-      "timestamp": "2026-12-07T22:05:00.984278+00:00"
-    },
-    {
-      "id": 423,
-      "web_name": "Shaw",
-      "status": "d",
-      "chance": 75,
-      "news": "Unspecified injury - 75% chance of playing",
-      "timestamp": "2026-12-07T22:05:00.984281+00:00"
+      "news": "Calf injury - 50% chance of playing",
+      "timestamp": "2026-12-08T19:43:11.547328+00:00"
     },
     {
       "id": 544,
@@ -48,7 +32,7 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Unknown return date",
-      "timestamp": "2026-12-07T22:05:00.984289+00:00"
+      "timestamp": "2026-12-08T19:43:11.547338+00:00"
     },
     {
       "id": 593,
@@ -56,7 +40,7 @@
       "status": "s",
       "chance": 0,
       "news": "Suspended until 19 Dec",
-      "timestamp": "2026-12-07T22:05:00.984293+00:00"
+      "timestamp": "2026-12-08T19:43:11.547341+00:00"
     }
   ]
 }
