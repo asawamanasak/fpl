@@ -1,6 +1,6 @@
 {
-  "last_checked": "2026-12-08T19:43:11.547413+00:00",
-  "total_alerts": 5,
+  "last_checked": "2026-12-10T07:31:29.660914+00:00",
+  "total_alerts": 4,
   "alerts": [
     {
       "id": 165,
@@ -8,7 +8,7 @@
       "status": "i",
       "chance": 0,
       "news": "Thigh injury - Unknown return date",
-      "timestamp": "2026-12-08T19:43:11.547299+00:00"
+      "timestamp": "2026-12-10T07:31:29.660798+00:00"
     },
     {
       "id": 204,
@@ -16,15 +16,7 @@
       "status": "d",
       "chance": 75,
       "news": "Unspecified injury - 75% chance of playing",
-      "timestamp": "2026-12-08T19:43:11.547319+00:00"
-    },
-    {
-      "id": 367,
-      "web_name": "Gakpo",
-      "status": "d",
-      "chance": 50,
-      "news": "Calf injury - 50% chance of playing",
-      "timestamp": "2026-12-08T19:43:11.547328+00:00"
+      "timestamp": "2026-12-10T07:31:29.660817+00:00"
     },
     {
       "id": 544,
@@ -32,7 +24,7 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Unknown return date",
-      "timestamp": "2026-12-08T19:43:11.547338+00:00"
+      "timestamp": "2026-12-10T07:31:29.660833+00:00"
     },
     {
       "id": 593,
@@ -40,7 +32,7 @@
       "status": "s",
       "chance": 0,
       "news": "Suspended until 19 Dec",
-      "timestamp": "2026-12-08T19:43:11.547341+00:00"
+      "timestamp": "2026-12-10T07:31:29.660836+00:00"
     }
   ]
 }
