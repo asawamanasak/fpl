@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-10T07:31:29.660914+00:00",
+  "last_checked": "2026-12-11T00:33:45.578496+00:00",
   "total_alerts": 4,
   "alerts": [
     {
@@ -8,15 +8,15 @@
       "status": "i",
       "chance": 0,
       "news": "Thigh injury - Unknown return date",
-      "timestamp": "2026-12-10T07:31:29.660798+00:00"
+      "timestamp": "2026-12-11T00:33:45.578347+00:00"
     },
     {
       "id": 204,
       "web_name": "Mitchell",
       "status": "d",
       "chance": 75,
-      "news": "Unspecified injury - 75% chance of playing",
-      "timestamp": "2026-12-10T07:31:29.660817+00:00"
+      "news": "Knee injury - 75% chance of playing",
+      "timestamp": "2026-12-11T00:33:45.578367+00:00"
     },
     {
       "id": 544,
@@ -24,7 +24,7 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Unknown return date",
-      "timestamp": "2026-12-10T07:31:29.660833+00:00"
+      "timestamp": "2026-12-11T00:33:45.578393+00:00"
     },
     {
       "id": 593,
@@ -32,7 +32,7 @@
       "status": "s",
       "chance": 0,
       "news": "Suspended until 19 Dec",
-      "timestamp": "2026-12-10T07:31:29.660836+00:00"
+      "timestamp": "2026-12-11T00:33:45.578398+00:00"
     }
   ]
 }
