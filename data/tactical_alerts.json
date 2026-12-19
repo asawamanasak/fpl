@@ -1,6 +1,6 @@
 {
-  "last_checked": "2026-12-19T15:35:15.395777+00:00",
-  "total_alerts": 4,
+  "last_checked": "2026-12-19T22:15:15.037727+00:00",
+  "total_alerts": 5,
   "alerts": [
     {
       "id": 165,
@@ -8,7 +8,7 @@
       "status": "d",
       "chance": 75,
       "news": "Thigh injury - 75% chance of playing",
-      "timestamp": "2026-12-19T15:35:15.395632+00:00"
+      "timestamp": "2026-12-19T22:15:15.037586+00:00"
     },
     {
       "id": 204,
@@ -16,7 +16,7 @@
       "status": "d",
       "chance": 25,
       "news": "Knee injury - 25% chance of playing",
-      "timestamp": "2026-12-19T15:35:15.395657+00:00"
+      "timestamp": "2026-12-19T22:15:15.037610+00:00"
     },
     {
       "id": 464,
@@ -24,7 +24,7 @@
       "status": "s",
       "chance": 0,
       "news": "Suspended until 30 Dec",
-      "timestamp": "2026-12-19T15:35:15.395670+00:00"
+      "timestamp": "2026-12-19T22:15:15.037628+00:00"
     },
     {
       "id": 544,
@@ -32,7 +32,15 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Unknown return date",
-      "timestamp": "2026-12-19T15:35:15.395675+00:00"
+      "timestamp": "2026-12-19T22:15:15.037636+00:00"
+    },
+    {
+      "id": 593,
+      "web_name": "Dedić",
+      "status": "d",
+      "chance": 75,
+      "news": "Hamstring injury - 75% chance of playing",
+      "timestamp": "2026-12-19T22:15:15.037640+00:00"
     }
   ]
 }
