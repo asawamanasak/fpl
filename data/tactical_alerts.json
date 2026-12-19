@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-18T16:44:14.997650+00:00",
+  "last_checked": "2026-12-19T15:35:15.395777+00:00",
   "total_alerts": 4,
   "alerts": [
     {
@@ -8,7 +8,7 @@
       "status": "d",
       "chance": 75,
       "news": "Thigh injury - 75% chance of playing",
-      "timestamp": "2026-12-18T16:44:14.997523+00:00"
+      "timestamp": "2026-12-19T15:35:15.395632+00:00"
     },
     {
       "id": 204,
@@ -16,15 +16,15 @@
       "status": "d",
       "chance": 25,
       "news": "Knee injury - 25% chance of playing",
-      "timestamp": "2026-12-18T16:44:14.997547+00:00"
+      "timestamp": "2026-12-19T15:35:15.395657+00:00"
     },
     {
-      "id": 346,
-      "web_name": "Calvert-Lewin",
-      "status": "d",
-      "chance": 75,
-      "news": "Knock - 75% chance of playing",
-      "timestamp": "2026-12-18T16:44:14.997559+00:00"
+      "id": 464,
+      "web_name": "Wissa",
+      "status": "s",
+      "chance": 0,
+      "news": "Suspended until 30 Dec",
+      "timestamp": "2026-12-19T15:35:15.395670+00:00"
     },
     {
       "id": 544,
@@ -32,7 +32,7 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Unknown return date",
-      "timestamp": "2026-12-18T16:44:14.997575+00:00"
+      "timestamp": "2026-12-19T15:35:15.395675+00:00"
     }
   ]
 }
