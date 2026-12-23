@@ -1,14 +1,22 @@
 {
-  "last_checked": "2026-12-21T19:30:08.455954+00:00",
-  "total_alerts": 4,
+  "last_checked": "2026-12-23T20:33:29.336274+00:00",
+  "total_alerts": 5,
   "alerts": [
+    {
+      "id": 183,
+      "web_name": "Rudoni",
+      "status": "d",
+      "chance": 75,
+      "news": "Shoulder injury - 75% chance of playing",
+      "timestamp": "2026-12-23T20:33:29.336122+00:00"
+    },
     {
       "id": 204,
       "web_name": "Mitchell",
       "status": "d",
-      "chance": 25,
-      "news": "Knee injury - 25% chance of playing",
-      "timestamp": "2026-12-21T19:30:08.455801+00:00"
+      "chance": 50,
+      "news": "Knee injury - 50% chance of playing",
+      "timestamp": "2026-12-23T20:33:29.336140+00:00"
     },
     {
       "id": 464,
@@ -16,7 +24,7 @@
       "status": "s",
       "chance": 0,
       "news": "Suspended until 30 Dec",
-      "timestamp": "2026-12-21T19:30:08.455842+00:00"
+      "timestamp": "2026-12-23T20:33:29.336157+00:00"
     },
     {
       "id": 544,
@@ -24,7 +32,7 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Unknown return date",
-      "timestamp": "2026-12-21T19:30:08.455849+00:00"
+      "timestamp": "2026-12-23T20:33:29.336163+00:00"
     },
     {
       "id": 593,
@@ -32,7 +40,7 @@
       "status": "d",
       "chance": 75,
       "news": "Hamstring injury - 75% chance of playing",
-      "timestamp": "2026-12-21T19:30:08.455854+00:00"
+      "timestamp": "2026-12-23T20:33:29.336185+00:00"
     }
   ]
 }
