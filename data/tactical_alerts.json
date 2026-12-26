@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-23T20:33:29.336274+00:00",
+  "last_checked": "2026-12-26T20:22:45.334395+00:00",
   "total_alerts": 5,
   "alerts": [
     {
@@ -8,7 +8,7 @@
       "status": "d",
       "chance": 75,
       "news": "Shoulder injury - 75% chance of playing",
-      "timestamp": "2026-12-23T20:33:29.336122+00:00"
+      "timestamp": "2026-12-26T20:22:45.334216+00:00"
     },
     {
       "id": 204,
@@ -16,7 +16,15 @@
       "status": "d",
       "chance": 50,
       "news": "Knee injury - 50% chance of playing",
-      "timestamp": "2026-12-23T20:33:29.336140+00:00"
+      "timestamp": "2026-12-26T20:22:45.334238+00:00"
+    },
+    {
+      "id": 367,
+      "web_name": "Gakpo",
+      "status": "d",
+      "chance": 75,
+      "news": "Unspecified injury - 75% chance of playing",
+      "timestamp": "2026-12-26T20:22:45.334250+00:00"
     },
     {
       "id": 464,
@@ -24,7 +32,7 @@
       "status": "s",
       "chance": 0,
       "news": "Suspended until 30 Dec",
-      "timestamp": "2026-12-23T20:33:29.336157+00:00"
+      "timestamp": "2026-12-26T20:22:45.334261+00:00"
     },
     {
       "id": 544,
@@ -32,15 +40,7 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Unknown return date",
-      "timestamp": "2026-12-23T20:33:29.336163+00:00"
-    },
-    {
-      "id": 593,
-      "web_name": "Dedić",
-      "status": "d",
-      "chance": 75,
-      "news": "Hamstring injury - 75% chance of playing",
-      "timestamp": "2026-12-23T20:33:29.336185+00:00"
+      "timestamp": "2026-12-26T20:22:45.334269+00:00"
     }
   ]
 }
