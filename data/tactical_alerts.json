@@ -1,22 +1,14 @@
 {
-  "last_checked": "2026-12-27T16:53:25.544763+00:00",
-  "total_alerts": 4,
+  "last_checked": "2026-12-27T21:20:58.938756+00:00",
+  "total_alerts": 3,
   "alerts": [
     {
       "id": 165,
       "web_name": "João Pedro",
       "status": "d",
       "chance": 75,
-      "news": "Unspecified injury - 75% chance of playing",
-      "timestamp": "2026-12-27T16:53:25.544631+00:00"
-    },
-    {
-      "id": 204,
-      "web_name": "Mitchell",
-      "status": "d",
-      "chance": 50,
-      "news": "Knee injury - 50% chance of playing",
-      "timestamp": "2026-12-27T16:53:25.544653+00:00"
+      "news": "Knee injury - 75% chance of playing",
+      "timestamp": "2026-12-27T21:20:58.938611+00:00"
     },
     {
       "id": 367,
@@ -24,7 +16,7 @@
       "status": "d",
       "chance": 75,
       "news": "Unspecified injury - 75% chance of playing",
-      "timestamp": "2026-12-27T16:53:25.544663+00:00"
+      "timestamp": "2026-12-27T21:20:58.938638+00:00"
     },
     {
       "id": 544,
@@ -32,7 +24,7 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Unknown return date",
-      "timestamp": "2026-12-27T16:53:25.544675+00:00"
+      "timestamp": "2026-12-27T21:20:58.938652+00:00"
     }
   ]
 }
