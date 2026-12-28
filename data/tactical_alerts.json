@@ -1,6 +1,6 @@
 {
-  "last_checked": "2026-12-27T21:20:58.938756+00:00",
-  "total_alerts": 3,
+  "last_checked": "2026-12-28T19:14:05.387290+00:00",
+  "total_alerts": 4,
   "alerts": [
     {
       "id": 165,
@@ -8,7 +8,7 @@
       "status": "d",
       "chance": 75,
       "news": "Knee injury - 75% chance of playing",
-      "timestamp": "2026-12-27T21:20:58.938611+00:00"
+      "timestamp": "2026-12-28T19:14:05.387123+00:00"
     },
     {
       "id": 367,
@@ -16,7 +16,15 @@
       "status": "d",
       "chance": 75,
       "news": "Unspecified injury - 75% chance of playing",
-      "timestamp": "2026-12-27T21:20:58.938638+00:00"
+      "timestamp": "2026-12-28T19:14:05.387152+00:00"
+    },
+    {
+      "id": 497,
+      "web_name": "Dubravka",
+      "status": "i",
+      "chance": 0,
+      "news": "Unspecified injury - Expected back 3 Jan",
+      "timestamp": "2026-12-28T19:14:05.387165+00:00"
     },
     {
       "id": 544,
@@ -24,7 +32,7 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Unknown return date",
-      "timestamp": "2026-12-27T21:20:58.938652+00:00"
+      "timestamp": "2026-12-28T19:14:05.387173+00:00"
     }
   ]
 }
