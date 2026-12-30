@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:04:51.748360+00:00",
+  "updated_at": "2026-12-30T23:29:19.643935+00:00",
   "completed_gameweeks": 18,
   "trajectory": [
     {
@@ -123,9 +123,9 @@
     },
     {
       "gw": 18,
-      "points": 8,
-      "total_points": 1082,
-      "overall_rank": 398543,
+      "points": 82,
+      "total_points": 1090,
+      "overall_rank": 526623,
       "in_top_100k": false
     }
   ]
