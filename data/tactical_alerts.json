@@ -1,22 +1,14 @@
 {
-  "last_checked": "2027-01-02T16:22:29.103629+00:00",
-  "total_alerts": 5,
+  "last_checked": "2027-01-02T20:55:15.096364+00:00",
+  "total_alerts": 4,
   "alerts": [
-    {
-      "id": 60,
-      "web_name": "Hill",
-      "status": "d",
-      "chance": 75,
-      "news": "Head injury - 75% chance of playing",
-      "timestamp": "2027-01-02T16:22:29.103443+00:00"
-    },
     {
       "id": 367,
       "web_name": "Gakpo",
       "status": "d",
       "chance": 75,
       "news": "Unspecified injury - 75% chance of playing",
-      "timestamp": "2027-01-02T16:22:29.103489+00:00"
+      "timestamp": "2027-01-02T20:55:15.096233+00:00"
     },
     {
       "id": 423,
@@ -24,7 +16,7 @@
       "status": "d",
       "chance": 75,
       "news": "Illness - 75% chance of playing",
-      "timestamp": "2027-01-02T16:22:29.103500+00:00"
+      "timestamp": "2027-01-02T20:55:15.096262+00:00"
     },
     {
       "id": 497,
@@ -32,7 +24,7 @@
       "status": "i",
       "chance": 0,
       "news": "Knee injury - Expected back 3 Jan",
-      "timestamp": "2027-01-02T16:22:29.103506+00:00"
+      "timestamp": "2027-01-02T20:55:15.096267+00:00"
     },
     {
       "id": 544,
@@ -40,7 +32,7 @@
       "status": "i",
       "chance": 0,
       "news": "Calf injury - Unknown return date",
-      "timestamp": "2027-01-02T16:22:29.103512+00:00"
+      "timestamp": "2027-01-02T20:55:15.096271+00:00"
     }
   ]
 }
